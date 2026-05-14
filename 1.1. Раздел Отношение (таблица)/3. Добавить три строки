@@ -1,0 +1,12 @@
+-- Занесите три последние записи в таблицуbook,  первая запись уже добавлена на 2.
+
+-- Моё решение:
+INSERT INTO book (book_id, title, author, price, amount) VALUES (2, "Белая гвардия", "Булгаков М.А.", 540.50, 5);
+INSERT INTO book (book_id, title, author, price, amount) VALUES (3, "Идиот", "Достоевский Ф.М.", 460.00, 10);
+INSERT INTO book (book_id, title, author, price, amount) VALUES (4, "Братья Карамазовы", "Достоевский Ф.М.", 799.01, 2);
+
+--Чужое решение:
+INSERT INTO book (title, author, price, amount) VALUES
+('Белая гвардия', 'Булгаков М.А.', 540.50 , 5),
+('Идиот', 'Достоевский Ф.М.', 460, 10),
+('Братья Карамазовы', 'Достоевский Ф.М.', 799.01, 2);
